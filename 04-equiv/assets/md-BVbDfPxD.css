@@ -1,0 +1,14 @@
+
+.equiv-operations-comic[data-v-a478fd05] { position: absolute; inset: 138px 48px auto; margin: 0;
+}
+.equiv-operations-comic img[data-v-a478fd05] { display: block; width: 100%; height: auto;
+}
+.equiv-operations-captions[data-v-a478fd05] { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; text-align: center; font-size: 16px; line-height: 1.4;
+}
+.equiv-operations-captions p[data-v-a478fd05] { margin: 6px 0;
+}
+.equiv-operations-solution[data-v-a478fd05] { font-size: 18px; margin-top: 30px;
+}
+.equiv-operations-solution > p + p[data-v-a478fd05],
+.equiv-operations-solution > ul + p[data-v-a478fd05] { margin-top: 16px;
+}
