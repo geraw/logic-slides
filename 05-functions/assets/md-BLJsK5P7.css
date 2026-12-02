@@ -1,0 +1,8 @@
+
+/* More air between the steps than the default step-proof spacing. */
+.step-proof.airy li[data-v-5898311a] { margin: .4em 0 !important;
+}
+.step-proof.airy p[data-v-5898311a] { margin: 0 0 .75em;
+}
+.step-proof.airy ul ul[data-v-5898311a] { margin: .4em 0;
+}

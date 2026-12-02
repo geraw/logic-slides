@@ -1,0 +1,19 @@
+
+.ba-table[data-v-2ffda1d7] { width: auto; margin: 0.6rem auto; border-collapse: collapse; font-size: 1.05em; direction: rtl !important;
+}
+.ba-table td[data-v-2ffda1d7], .ba-table th[data-v-2ffda1d7] { direction: rtl;
+}
+.ba-table td[data-v-2ffda1d7], .ba-table th[data-v-2ffda1d7] { padding: 0.2rem 0.75rem; border: 1px solid #e2e8f0;
+}
+.ba-table tr:first-child th[data-v-2ffda1d7] { background: #eef2ff; color: #3730a3;
+}
+.ba-table th.ba-label[data-v-2ffda1d7] { background: #eef2ff; color: #3730a3; text-align: right; white-space: nowrap;
+}
+.ba-table tr:first-child th.ba-label[data-v-2ffda1d7] { background: transparent; border: none;
+}
+.ba-table tr.ba-first-property[data-v-2ffda1d7] > * { border-top: 3px solid #94a3b8;
+}
+.ba-table td.yes[data-v-2ffda1d7] { color: #15803d; font-weight: 700;
+}
+.ba-table td.no[data-v-2ffda1d7] { color: #dc2626;
+}

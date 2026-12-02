@@ -1,0 +1,84 @@
+
+.fse[data-v-d7f0355a] { direction: rtl; user-select: none; display: grid; grid-template-columns: 310px minmax(0, 1fr); column-gap: 26px; row-gap: 8px; align-items: start;
+}
+.fse[data-v-d7f0355a] .katex { direction: ltr; unicode-bidi: isolate;
+}
+.fse button[data-v-d7f0355a] { cursor: pointer;
+}
+.fse-top[data-v-d7f0355a] { grid-column: 1 / -1; display: flex; align-items: center; gap: 22px; padding-bottom: 6px; border-bottom: 1px solid #e2e8f0;
+}
+.fse-size[data-v-d7f0355a] { display: flex; align-items: center; gap: 6px; direction: ltr;
+}
+.fse-set[data-v-d7f0355a] { font-size: 17px; min-width: 128px; text-align: center;
+}
+.fse-step[data-v-d7f0355a] { width: 26px; height: 26px; border-radius: 50%; border: 1px solid #3333b3; color: #3333b3; background: white; font-size: 17px; font-weight: 700; line-height: 1;
+}
+.fse-step[data-v-d7f0355a]:hover:not(:disabled) { background: #eef2ff;
+}
+.fse-step[data-v-d7f0355a]:disabled { border-color: #cbd5e1; color: #cbd5e1; cursor: default;
+}
+.fse-count[data-v-d7f0355a] { margin-inline-start: auto; font-size: 19px; color: #1e3a8a;
+}
+.fse-edit[data-v-d7f0355a] { display: flex; flex-direction: column; gap: 4px;
+}
+.fse-hint[data-v-d7f0355a] { font-size: 14px; color: #475569;
+}
+.fse-choices[data-v-d7f0355a] { display: flex; flex-direction: column; gap: 3px; direction: ltr; align-items: center;
+}
+.fse-choices.two[data-v-d7f0355a] { display: grid; grid-template-columns: auto auto; justify-content: center; column-gap: 14px;
+}   /* four elements: two rows of two */
+.fse-choice[data-v-d7f0355a] { display: flex; align-items: center; gap: 6px;
+}
+.fse-lhs[data-v-d7f0355a] { font-size: 16px; width: 58px; text-align: right;
+}
+.fse-chip[data-v-d7f0355a] { width: 30px; height: 22px; border-radius: 6px; border: 1px solid #94a3b8; background: white; font-size: 14px; font-weight: 600; color: #334155;
+}
+.fse-chip[data-v-d7f0355a]:hover { background: #eef2ff;
+}
+.fse-chip.on[data-v-d7f0355a] { background: #3333b3; border-color: #3333b3; color: white;
+}
+.fse-none[data-v-d7f0355a] { font-size: 14.5px; color: #991b1b; background: #fef2f2; border-radius: 8px; padding: 6px 10px;
+}
+.fse-big[data-v-d7f0355a] { width: 213px; height: 145px; align-self: center;
+}
+.fse-pairs[data-v-d7f0355a] { font-size: 15px; text-align: center; white-space: nowrap;
+}
+.fse-verdict[data-v-d7f0355a] { font-size: 14px; line-height: 1.4; white-space: nowrap;
+}
+.fse-verdict .yes[data-v-d7f0355a] { color: #15803d;
+}
+.fse-verdict .no[data-v-d7f0355a] { color: #b45309;
+}
+.fse-gallery[data-v-d7f0355a] { display: flex; flex-direction: column; gap: 8px;
+}
+.fse-bar[data-v-d7f0355a] { display: flex; align-items: center; gap: 8px; font-size: 14px; color: #475569; min-height: 28px;
+}
+.fse-toggle[data-v-d7f0355a] { font-size: 14px; padding: 1px 12px; border-radius: 999px; border: 1px solid #16a34a; color: #15803d; background: white;
+}
+.fse-toggle[data-v-d7f0355a]:hover { background: #f0fdf4;
+}
+.fse-toggle.on[data-v-d7f0355a] { background: #16a34a; color: white;
+}
+.fse-matched[data-v-d7f0355a] { font-weight: 700; color: #15803d;
+}
+.fse-grid[data-v-d7f0355a] { display: grid; justify-content: center; direction: rtl;
+}
+.fse-tile[data-v-d7f0355a] { display: flex; flex-direction: column; align-items: center; padding: 2px; border: 1.5px solid #cbd5e1; border-radius: 7px; background: white;
+  transition: background .2s, opacity .2s, border-color .2s;
+}
+.fse-tile svg[data-v-d7f0355a] { width: 100%; height: auto; display: block;
+}
+.fse-tile[data-v-d7f0355a]:hover { border-color: #3333b3;
+}
+.fse-tile.hit[data-v-d7f0355a] { background: #dcfce7; border-color: #16a34a;
+}
+.fse-tile.dim[data-v-d7f0355a] { opacity: .3;
+}
+.fse-tile.sel[data-v-d7f0355a] { border-color: #3333b3; background: #c7d2fe; box-shadow: 0 0 0 2px #3333b3; opacity: 1;
+}
+.fse-tile.sel.hit[data-v-d7f0355a] { background: #bbf7d0;
+}
+.fse-label[data-v-d7f0355a] { font-size: 12px; line-height: 15px; color: #3730a3; direction: ltr;
+}
+.fse-note[data-v-d7f0355a] { font-size: 14px; color: #475569; text-align: center;
+}

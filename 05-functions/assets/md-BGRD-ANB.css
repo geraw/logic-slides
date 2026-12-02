@@ -1,0 +1,25 @@
+
+.intro-text[data-v-206918b4] { width: 505px; font-size: 16px; line-height: 1.5; margin-top: 6px;
+}
+.intro-text ul ul[data-v-206918b4] { padding-inline-start: 1.2em;
+}
+.intro-text li[data-v-206918b4] { margin: 9px 0;
+}
+.intro-text p[data-v-206918b4] { margin: 0;
+}
+.intro-views[data-v-206918b4] { position: absolute; left: 44px; top: 136px; width: 336px; display: flex; flex-direction: column; gap: 18px; font-size: 16px;
+}
+.iv-title[data-v-206918b4] { text-align: center; font-size: 15px; color: #475569;
+}
+.iv-card[data-v-206918b4] { position: relative; border: 1px solid #cbd5e1; border-radius: 10px; padding: 16px 10px 8px; text-align: center; white-space: nowrap;
+}
+.iv-card svg[data-v-206918b4] { width: 262px; height: 157px; display: block; margin: 0 auto; pointer-events: none;
+}
+.iv-tag[data-v-206918b4] { position: absolute; top: -9px; right: 12px; background: white; padding: 0 6px; font-size: 13px; line-height: 18px; color: #475569;
+}
+.iv-dom[data-v-206918b4] { font-size: 14px; color: #475569; margin-inline-start: 10px;
+}
+.iv-main[data-v-206918b4] { border: 2px solid #3333b3; background: #eef2ff;
+}
+.iv-main .iv-tag[data-v-206918b4] { color: #3333b3; font-weight: 700; background: linear-gradient(white 50%, #eef2ff 50%);
+}
