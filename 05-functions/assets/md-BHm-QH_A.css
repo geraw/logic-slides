@@ -1,0 +1,10 @@
+
+/* Green marks the facts the proof uses, grey the ones it never needs. */
+.step-proof .have[data-v-a90c0d4e] { background: #dcfce7; border-radius: 4px; padding: 1px 3px;
+}
+.step-proof .unused .katex[data-v-a90c0d4e] { color: #94a3b8;
+}
+.step-proof .ltr[data-v-a90c0d4e] { direction: ltr; unicode-bidi: isolate; display: inline-block; white-space: nowrap;
+}
+.step-proof li[data-v-a90c0d4e] { margin: .32em 0 !important;
+}
