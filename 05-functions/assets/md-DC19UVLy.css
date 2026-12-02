@@ -1,0 +1,34 @@
+
+/* A note that points at the definition box: the words slide in, then the arrow is drawn towards the box. */
+.rel-note[data-v-9c16204a] { position: absolute; left: 65px; top: 186px; width: 320px; height: 80px; color: #c2410c; pointer-events: none;
+}
+.rel-note svg[data-v-9c16204a] { position: absolute; inset: 0; width: 100%; height: 100%;
+}
+.rel-note span[data-v-9c16204a] { position: absolute; right: 76px; top: 42px; font-size: 18px; font-weight: 700; white-space: nowrap;
+}
+.rel-note .shaft[data-v-9c16204a] { stroke-dasharray: 1;
+}
+.rel-note:not(.slidev-vclick-hidden) span[data-v-9c16204a] { animation: rel-note-words-9c16204a .45s ease-out both;
+}
+.rel-note:not(.slidev-vclick-hidden) .shaft[data-v-9c16204a] { animation: rel-note-draw-9c16204a .45s .4s ease-out both;
+}
+.rel-note:not(.slidev-vclick-hidden) .head[data-v-9c16204a] { animation: rel-note-head-9c16204a .2s .8s ease-out both;
+}
+@keyframes rel-note-words-9c16204a {
+from { opacity: 0; transform: translateX(-14px);
+}
+to { opacity: 1; transform: none;
+}
+}
+@keyframes rel-note-draw-9c16204a {
+from { stroke-dashoffset: 1;
+}
+to { stroke-dashoffset: 0;
+}
+}
+@keyframes rel-note-head-9c16204a {
+from { opacity: 0;
+}
+to { opacity: 1;
+}
+}
