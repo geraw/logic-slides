@@ -1,0 +1,6 @@
+
+/* Inline math sits in RTL Hebrew text; KaTeX renders as an inline-block and the
+   surrounding space often collapses, gluing the symbol to the adjacent word.
+   A small logical (RTL-aware) margin guarantees a gap on both sides. */
+.tex-inline[data-v-91079b90] { margin-inline: 0.15em;
+}
