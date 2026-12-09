@@ -1,0 +1,57 @@
+
+.comp-h[data-v-a27194c0] { font-weight:700; color:#3730a3; font-size:19px; margin: 10px 0 8px; text-align:center;
+}
+.comp-inherit[data-v-a27194c0] { margin-top: 4px;
+}
+.comp-pair[data-v-a27194c0] { display:flex; gap: 36px; justify-content:center;
+}
+.comp-stmt[data-v-a27194c0] { background:#eef2ff; border:1.5px solid #c7d2fe; border-radius:12px; padding:8px 20px; font-size:19px;
+}
+.comp-stmt p[data-v-a27194c0] { margin:0;
+}
+.comp-infer[data-v-a27194c0] { margin-top: 12px;
+}
+.comp-grid[data-v-a27194c0] { display:grid; grid-template-columns: auto 1fr 1fr; gap: 10px; max-width: 780px; margin: 0 auto; direction: rtl;
+}
+.comp-grid .cell[data-v-a27194c0] { padding: 11px 14px; border-radius: 12px; font-size: 19px; display:flex; align-items:center; justify-content:center; text-align:center; min-height: 30px;
+}
+.comp-grid .cell p[data-v-a27194c0] { margin:0;
+}
+.comp-grid .corner[data-v-a27194c0] { background: transparent;
+}
+.comp-grid .colhead[data-v-a27194c0], .comp-grid .rowhead[data-v-a27194c0] { background:#eef2ff; color:#3730a3; font-weight:700;
+}
+.comp-grid .ans[data-v-a27194c0] { border:1.5px solid #e2e8f0;
+}
+.comp-grid .ans-yes[data-v-a27194c0] { background:#f0fdf4; border-color:#bbf7d0;
+}
+.comp-grid .ans-no[data-v-a27194c0] { background:#fef2f2; border-color:#fecaca;
+}
+.comp-grid .ans-no[data-v-a27194c0]:hover { background:#fee2e2; cursor:pointer;
+}
+.comp-grid .badge.yes[data-v-a27194c0] { color:#15803d;
+}
+.comp-grid .badge[data-v-a27194c0] { margin-inline-start:6px;
+}
+.comp-takeaway[data-v-a27194c0] { margin: 10px auto 0; max-width: 860px; text-align:center; font-size:17px; background:#fffbeb; border:1.5px solid #fde68a; border-radius:12px; padding:8px 20px; line-height:1.45;
+}
+.comp-takeaway p[data-v-a27194c0] { margin:0;
+}
+.comp-stmt[data-v-a27194c0]:not(.slidev-vclick-hidden){ animation: comp-in-a27194c0 .4s ease-out both;
+}
+.comp-grid .ans[data-v-a27194c0]:not(.slidev-vclick-hidden){ animation: comp-pop-a27194c0 .42s cubic-bezier(.2,1.5,.4,1) both;
+}
+.comp-takeaway[data-v-a27194c0]:not(.slidev-vclick-hidden){ animation: comp-in-a27194c0 .45s ease-out both;
+}
+@keyframes comp-in-a27194c0 {
+from{opacity:0; transform: translateY(10px);}
+to{opacity:1; transform:none;}
+}
+@keyframes comp-pop-a27194c0 {
+from{opacity:0; transform: scale(.55);}
+to{opacity:1; transform:none;}
+}
+@media (prefers-reduced-motion: reduce){
+.comp-stmt[data-v-a27194c0], .comp-grid .ans[data-v-a27194c0], .comp-takeaway[data-v-a27194c0]{ animation:none !important;
+}
+}
