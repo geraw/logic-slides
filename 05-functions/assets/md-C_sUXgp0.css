@@ -1,0 +1,80 @@
+
+.wdx[data-v-bc548b48] { direction: rtl; user-select: none; display: grid; grid-template-columns: 215px minmax(0, 1fr) 285px; column-gap: 22px; row-gap: 8px; align-items: start;
+}
+.wdx[data-v-bc548b48] .katex { direction: ltr; unicode-bidi: isolate;
+}
+.wdx button[data-v-bc548b48] { cursor: pointer;
+}
+.wdx-title[data-v-bc548b48] { font-size: 15px; font-weight: 700; color: #3730a3; margin-bottom: 6px;
+}
+.wdx-controls[data-v-bc548b48] { display: flex; flex-direction: column; gap: 12px;
+}
+.wdx-chips[data-v-bc548b48] { display: flex; gap: 8px; direction: ltr; justify-content: flex-end;
+}
+.wdx-chip[data-v-bc548b48] { width: 34px; height: 28px; border-radius: 7px; border: 1px solid #94a3b8; background: white; font-size: 15px; font-weight: 600; color: #334155;
+}
+.wdx-rules[data-v-bc548b48] { display: flex; flex-direction: column; gap: 6px;
+}
+.wdx-rule[data-v-bc548b48] { padding: 4px 8px; border-radius: 7px; border: 1px solid #94a3b8; background: white; font-size: 15px; color: #334155; text-align: center;
+}
+.wdx-chip[data-v-bc548b48]:hover, .wdx-rule[data-v-bc548b48]:hover { background: #eef7f4;
+}
+.wdx-chip.on[data-v-bc548b48], .wdx-rule.on[data-v-bc548b48] { background: #147e78; border-color: #147e78; color: white;
+}
+.wdx-hint[data-v-bc548b48] { font-size: 14px; color: #475569; border-top: 1px solid #e2e8f0; padding-top: 9px; line-height: 1.5;
+}
+.wdx-formula[data-v-bc548b48] { text-align: center; font-size: 16px; margin-top: 4px; color: #21415b;
+}
+.wdx-reps[data-v-bc548b48], .wdx-quot[data-v-bc548b48] { display: flex; flex-direction: column; align-items: center;
+}
+.wdx table[data-v-bc548b48] { direction: ltr; border-collapse: separate; border-spacing: 4px; margin: 0; width: auto;
+}
+.wdx table tr[data-v-bc548b48] { background: none; border: none;
+}
+.wdx th[data-v-bc548b48], .wdx td[data-v-bc548b48] { padding: 0; border: none; text-align: center; font-variant-numeric: tabular-nums;
+}
+.wdx th[data-v-bc548b48] { font-size: 15px; font-weight: 500; color: #64748b; width: 46px; height: 32px;
+}
+.wdx th.std[data-v-bc548b48] { color: #21415b; font-weight: 800;
+}
+.wdx th.corner[data-v-bc548b48] { font-size: 12.5px; color: #94a3b8;
+}
+.wdx th.cur[data-v-bc548b48] { color: #3730a3;
+}
+.wdx-grid td[data-v-bc548b48] { width: 46px; height: 32px; border-radius: 7px; font-size: 16px; font-weight: 700; cursor: pointer; border: 2px solid transparent;
+}
+.wdx-grid td.t[data-v-bc548b48] { background: #e4f4f0; color: #147e78;
+}
+.wdx-grid td.f[data-v-bc548b48] { background: #f1f5f9; color: #64748b;
+}
+.wdx-grid td.wit[data-v-bc548b48] { border-color: #b45309;
+}
+.wdx-grid td.picked[data-v-bc548b48] { box-shadow: 0 0 0 2px #3730a3;
+}
+.wdx-legend[data-v-bc548b48] { font-size: 13px; color: #64748b; margin-top: 4px;
+}
+.wdx-table td[data-v-bc548b48] { width: 46px; height: 34px; border-radius: 7px; font-size: 17px; font-weight: 800; cursor: pointer; border: 2px solid transparent;
+}
+.wdx-table td.yes[data-v-bc548b48] { background: #e4f4f0; color: #147e78;
+}
+.wdx-table td.no[data-v-bc548b48] { background: #f1f5f9; color: #64748b;
+}
+.wdx-table td.mixed[data-v-bc548b48] { background: #fff1e3; color: #b45309;
+}
+.wdx-table td.sel[data-v-bc548b48] { border-color: #3730a3;
+}
+.wdx-verdict[data-v-bc548b48] { margin-top: 6px; font-size: 14px; line-height: 1.45; text-align: center; padding: 5px 10px; border-radius: 9px; background: #fff7ed; border: 1.5px solid #fed7aa; color: #7c2d12;
+}
+.wdx-verdict.ok[data-v-bc548b48] { background: #eef7f4; border-color: #9fd5cb; color: #125e59;
+}
+.wdx-explain[data-v-bc548b48] { grid-column: 1 / -1; font-size: 15.5px; line-height: 1.55; border-radius: 10px; padding: 6px 13px; background: #f8fafc; border: 1.5px solid #e2e8f0; min-height: 40px;
+}
+.wdx-explain.mixed[data-v-bc548b48] { background: #fff7ed; border-color: #fed7aa;
+}
+.wdx-explain.yes[data-v-bc548b48] { background: #eef7f4; border-color: #9fd5cb;
+}
+
+.wdx-lead[data-v-676d9d26] { font-size: 16px; max-width: 980px; margin: 2px auto 10px; line-height: 1.5; color: #334155;
+}
+.wdx-lead p[data-v-676d9d26] { margin: 0;
+}
