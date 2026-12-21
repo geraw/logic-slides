@@ -1,0 +1,15 @@
+
+.strengthened-proof[data-v-56889936] { margin-top: 0; font-size: 17px;
+}
+.strengthened-proof p[data-v-56889936] { margin: 0 0 5px; line-height: 1.42;
+}
+.proof-stage[data-v-56889936] { display: grid; grid-template-columns: 155px 1fr; gap: 18px; border-top: 1px solid #ccd6ea; padding: 7px 0 3px;
+}
+.stage-label[data-v-56889936] { text-align: center; color: #28388f; border-left: 3px solid #c5d1fb;
+}
+.proof-chain[data-v-56889936] { text-align: center; background: #f2f6fc; font-size: 19px; padding: 5px 0; margin: 5px 0;
+}
+.proof-chain p[data-v-56889936] { margin: 0;
+}
+.proof-return[data-v-56889936] { background: #eef2ff;
+}

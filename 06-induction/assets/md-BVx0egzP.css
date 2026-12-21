@@ -1,0 +1,21 @@
+
+.equiv[data-v-cbcfc0ae] { position: relative; padding-left: 150px; margin-top: 6px;
+}
+.equiv .card[data-v-cbcfc0ae] { display: grid; grid-template-columns: 1fr 500px; align-items: center; column-gap: 14px; height: 76px;
+}
+.equiv .name[data-v-cbcfc0ae] { font-size: 16.5px; font-weight: 700; color: #193750; line-height: 1.4; white-space: nowrap;
+}
+.equiv .name small[data-v-cbcfc0ae] { display: block; font-size: 14px; font-weight: 400; color: #475569; white-space: normal;
+}
+.equiv .formula-box[data-v-cbcfc0ae] { margin: 0; padding: 9px 6px; font-size: 15px; width: 100%; box-sizing: border-box;
+}
+.equiv .imp[data-v-cbcfc0ae] { height: 44px; display: flex; align-items: center; gap: 10px; font-size: 15.5px; color: #0d5e59; padding-inline-start: 26px;
+}
+.equiv .imp b[data-v-cbcfc0ae] { font-size: 22px; color: #193750;
+}
+.equiv .back[data-v-cbcfc0ae] { position: absolute; left: 0; top: 0;
+}
+.equiv .back-note[data-v-cbcfc0ae] { position: absolute; left: 28px; top: 112px; width: 116px; font-size: 14px; line-height: 1.5; color: #0d5e59; text-align: center;
+}
+.slidev-layout > p[data-v-cbcfc0ae] { font-size: 17.5px; margin-top: 16px;
+}
