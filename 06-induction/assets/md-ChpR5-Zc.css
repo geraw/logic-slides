@@ -1,0 +1,13 @@
+
+.sum-proof[data-v-f5fc7d2e] { font-size: 16px; margin-top: 2px;
+}
+.sum-proof li[data-v-f5fc7d2e] { margin: 3px 0 !important;
+}
+.sum-proof > p[data-v-f5fc7d2e] { margin-bottom: 5px;
+}
+.sum-proof .chain[data-v-f5fc7d2e] { display: grid; grid-template-columns: auto auto auto; justify-content: center; column-gap: 6px; row-gap: 8px; align-items: center; margin: 16px 0 6px;
+}
+.sum-proof .chain .lhs[data-v-f5fc7d2e] { text-align: right;
+}
+.sum-proof .chain .why[data-v-f5fc7d2e] { color: #475569; font-size: 14.5px; text-align: left; margin-left: 40px; padding: 2px 12px; border-left: 3px solid #bfdbfe;
+}

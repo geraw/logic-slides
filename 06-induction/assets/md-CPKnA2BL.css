@@ -1,0 +1,9 @@
+
+.ind-parts[data-v-bcbdf601] { font-size: 17px; margin-top: 6px;
+}
+.ind-parts > p[data-v-bcbdf601], .ind-parts .slidev-vclick-target > p[data-v-bcbdf601] { margin: 20px 0 6px !important;
+}
+.ind-parts > p[data-v-bcbdf601]:first-child { margin-top: 0 !important;
+}
+.ind-parts li[data-v-bcbdf601] { margin: 7px 0 !important;
+}
