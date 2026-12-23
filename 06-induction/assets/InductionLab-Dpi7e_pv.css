@@ -1,0 +1,90 @@
+
+/* Not scoped: the tspans sit inside other components' SVGs. */
+.m-var { font-family: KaTeX_Math, 'Times New Roman', serif; font-style: italic; font-weight: normal;
+}
+.m-num, .m-sub { font-family: KaTeX_Main, 'Times New Roman', serif; font-style: normal; font-weight: normal;
+}
+/* The only superscript in the demos is a structure's name (0ᴹ), a letter, so it is italic like t^M on the slides. */
+.m-sup { font-family: KaTeX_Math, 'Times New Roman', serif; font-style: italic; font-weight: normal;
+}
+.m-sub, .m-sup { font-size: 70%;
+}
+.math-text .m-sub { vertical-align: -0.25em;
+}
+.math-text .m-sup { vertical-align: 0.5em;
+}
+.math-text { unicode-bidi: isolate; white-space: nowrap;
+}
+
+.green[data-v-d90541f8]{color:#0d7a73;font-weight:bold}.golden[data-v-d90541f8]{color:#a56a00;font-weight:bold}
+.lab[data-v-d90541f8]{text-align:center;background:transparent;border-radius:16px;padding:12px;color:#193750;font:19px/1.6 Arial;margin-top:14px}
+input[data-v-d90541f8]{width:220px;vertical-align:middle;accent-color:#087e83}
+b[data-v-d90541f8],button[data-v-d90541f8]{display:inline-block;background:white;margin:5px;padding:4px 12px;border-radius:8px;border:2px solid #193750}
+button[data-v-d90541f8]{cursor:pointer}
+.hot[data-v-d90541f8],button[data-v-d90541f8]:hover,.gold[data-v-d90541f8]{background:#ffce72}
+.done[data-v-d90541f8],i[data-v-d90541f8]{background:#44beb3;color:#193750}
+.steps[data-v-d90541f8]{display:inline-block;text-align:left;line-height:1.5}
+.steps b[data-v-d90541f8]{margin:3px 4px;padding:0 11px}
+.steps+div[data-v-d90541f8]{font-size:16px}
+.minlab .line[data-v-d90541f8]{display:flex;justify-content:center;align-items:flex-start}
+.minlab .cell[data-v-d90541f8]{display:flex;flex-direction:column;align-items:center}
+.minlab .cell b[data-v-d90541f8]{min-width:46px;margin:6px 4px 0}
+.minlab .cell small[data-v-d90541f8]{font-size:14px;line-height:1.5;color:#64748b}
+.minlab .out b[data-v-d90541f8]{background:#e8ebf0;color:#94a3b8;border-color:#a8b3c2;text-decoration:line-through}
+.minlab .cand b[data-v-d90541f8]{background:#ffce72}
+.minlab .cand small[data-v-d90541f8]{color:#a56a00;font-weight:bold}
+.minlab .more[data-v-d90541f8]{margin:8px 6px 0;font-size:24px}
+.minlab .say[data-v-d90541f8]{display:inline-block;text-align:right;margin-top:4px;line-height:1.6}
+.minlab .num[data-v-d90541f8]{display:inline-block;width:1.5em;height:1.5em;line-height:1.5em;margin-inline-end:8px;border-radius:50%;background:#193750;color:white;font-size:14px;text-align:center}
+.minlab .concl[data-v-d90541f8]{font-weight:bold;color:#b54200}
+.minlab .push[data-v-d90541f8]{width:20px;margin-top:12px;font-size:18px;color:#0d7a73;visibility:hidden}
+.minlab .push.on[data-v-d90541f8]{visibility:visible}
+.minlab.counter .cell b[data-v-d90541f8]{margin-inline:0}
+.minlab .ok b[data-v-d90541f8]{background:#c5efe8;border-color:#0d7a73}
+.minlab .ok small[data-v-d90541f8]{color:#0d7a73;font-weight:bold}
+.minlab .bad b[data-v-d90541f8]{background:#ffd3c7;border-color:#b54200}
+.minlab .bad small[data-v-d90541f8]{color:#b54200;font-weight:bold}
+.minlab var[data-v-d90541f8]{font-family:'Times New Roman',serif;font-style:italic;font-size:1.1em}
+.row[data-v-d90541f8]{height:19px;display:flex;justify-content:center}
+.rect[data-v-d90541f8]{position:relative;display:inline-block;vertical-align:top}
+.copy[data-v-d90541f8]{position:absolute;inset:0;transform-origin:50% 50%;transition:transform 1.5s ease-in-out}
+.copy.turned[data-v-d90541f8]{transform:rotate(180deg)}
+.copy i[data-v-d90541f8]{background:#1c9c92;box-shadow:inset 0 0 0 2px #193750}
+.copy i.none[data-v-d90541f8]{visibility:hidden}
+button[data-v-d90541f8]:disabled{opacity:.45;cursor:default}
+
+/* ---- Card look: a card, a filled slider, pill buttons, soft chips ---- */
+.fresh[data-v-d90541f8]{width:fit-content;margin:14px auto 0;padding:14px 26px 12px;border-radius:20px;
+ background:linear-gradient(180deg,#fbfdff,#eef4fa);border:1px solid #d5e1ee;
+ box-shadow:0 8px 22px rgba(25,55,80,.10),0 1px 3px rgba(25,55,80,.08);font-family:inherit;font-size:18px}
+.fresh var[data-v-d90541f8],.fresh .badge var[data-v-d90541f8]{font-family:KaTeX_Math,'Times New Roman',serif;font-style:italic}
+.fresh label[data-v-d90541f8]{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:4px}
+.fresh .badge[data-v-d90541f8]{display:inline-block;min-width:2.2em;padding:1px 12px;border-radius:999px;background:#193750;color:white;font-weight:bold;font-size:17px;line-height:1.6;margin:0;border:0}
+.fresh input[type=range][data-v-d90541f8]{-webkit-appearance:none;appearance:none;width:240px;height:8px;border-radius:99px;cursor:pointer;
+ background:linear-gradient(to right,#0d9488 var(--fill),#d3dde8 var(--fill))}
+.fresh input[type=range][data-v-d90541f8]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:white;border:3px solid #0d9488;box-shadow:0 2px 6px rgba(13,148,136,.35)}
+.fresh input[type=range][data-v-d90541f8]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:white;border:3px solid #0d9488}
+.fresh b[data-v-d90541f8]{border:1.5px solid #a9bccf;border-radius:10px;box-shadow:0 1px 2px rgba(25,55,80,.12);font-weight:600;transition:background .25s,border-color .25s,transform .25s}
+.fresh b.hot[data-v-d90541f8]{background:#ffe2a0;border-color:#e2a52a}
+.fresh button[data-v-d90541f8]{border:0;border-radius:999px;padding:7px 20px;background:#0d9488;color:white;font-weight:bold;box-shadow:0 3px 8px rgba(13,148,136,.3);transition:background .2s,transform .2s}
+.fresh button[data-v-d90541f8]:hover{background:#0b7c72;transform:translateY(-1px)}
+.fresh .caption[data-v-d90541f8]{margin-top:4px}
+/* Math in the demos uses the slides' KaTeX fonts: upright KaTeX_Main for numbers and operators, italic KaTeX_Math for variables. */
+.fresh b[data-v-d90541f8],.fresh .badge[data-v-d90541f8],.fresh .formula[data-v-d90541f8],.fresh .steps[data-v-d90541f8],.fresh .minlab small[data-v-d90541f8],.fresh .say [dir=ltr][data-v-d90541f8]{font-family:KaTeX_Main,'Times New Roman',serif;font-weight:normal}
+.fresh var[data-v-d90541f8]{font-size:1em}
+.fresh .formula[data-v-d90541f8]{margin-top:4px;font-size:19px}
+.fresh button.chip[data-v-d90541f8]{background:white;color:#193750;font-weight:600;border:1.5px solid #a9bccf;border-radius:10px;box-shadow:0 1px 2px rgba(25,55,80,.12);padding:4px 12px}
+.fresh button.chip[data-v-d90541f8]:hover{background:#fff4d6;transform:none}
+.fresh button.chip.hot[data-v-d90541f8]{background:#ffe2a0;border-color:#e2a52a}
+.fresh .done[data-v-d90541f8]{background:#c9efe8;border-color:#0d9488}
+.fresh .minlab .out b[data-v-d90541f8]{background:#eef1f5;border-color:#c6d0db}
+.fresh .minlab .cand b[data-v-d90541f8]{background:#ffe2a0;border-color:#e2a52a;transform:scale(1.08)}
+.fresh i[data-v-d90541f8]{border-radius:5px}
+.fresh .gold[data-v-d90541f8]{background:#ffd36e}
+.fresh .minlab .cell b[data-v-d90541f8]{border-radius:12px}
+.fresh .minlab .ok b[data-v-d90541f8]{background:#d3f3ec;border-color:#0d9488}
+.fresh .minlab .bad b[data-v-d90541f8]{background:#ffe0d6;border-color:#d1572a;transform:scale(1.08)}
+.fresh .minlab .push[data-v-d90541f8]{color:#0d9488}
+.fresh .minlab .num[data-v-d90541f8]{background:#0d9488}
+.fresh .minlab .say[data-v-d90541f8]{background:white;border:1px solid #e1e9f2;border-radius:14px;padding:6px 16px;margin-top:8px}
+i[data-v-d90541f8]{display:block;width:17px;height:17px;margin:1px;border-radius:4px}

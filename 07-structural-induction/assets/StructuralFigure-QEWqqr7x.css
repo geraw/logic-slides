@@ -1,0 +1,18 @@
+
+.figure[data-v-b26cc55f]{display:grid;justify-items:center;align-content:center;padding:0;cursor:pointer;background:transparent}
+svg[data-v-b26cc55f]{width:100%;overflow:visible}
+text[data-v-b26cc55f]{font:600 23px Arial,sans-serif;dominant-baseline:central;text-anchor:middle}
+path[data-v-b26cc55f]{fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+text.label[data-v-b26cc55f]{font-size:18px}
+.ctor[data-v-b26cc55f]{cursor:pointer}
+.ctor .hit[data-v-b26cc55f]{fill:transparent;stroke:transparent;stroke-width:2;transition:fill .2s}
+.ctor:hover .hit[data-v-b26cc55f],.ctor:focus-visible .hit[data-v-b26cc55f]{fill:#eef4fa;stroke:#c8d6e5}
+.ctor.used .hit[data-v-b26cc55f]{fill:#fde6d4;stroke:#bf570c}
+.ctor.off[data-v-b26cc55f]{opacity:.4;cursor:default}
+.ctor[data-v-b26cc55f]:focus{outline:none}
+.tower[data-v-b26cc55f]{transition:transform .3s}
+small.hint[data-v-b26cc55f]{background:transparent;color:#5b6b7d}
+small.again[data-v-b26cc55f]{cursor:pointer}
+small.again[data-v-b26cc55f]:hover{background:#007e80;color:white}
+small[data-v-b26cc55f]{font:600 15px/1.5 Arial,sans-serif;color:#17676e;background:#e1f5f2;border-radius:18px;padding:1px 13px}
+button:hover small[data-v-b26cc55f],button:focus-visible small[data-v-b26cc55f]{background:#007e80;color:white}

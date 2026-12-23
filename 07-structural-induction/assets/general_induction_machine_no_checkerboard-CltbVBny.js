@@ -1,1 +1,0 @@
-var e=`/logic-slides/07-structural-induction/assets/general_induction_machine_no_checkerboard-CRsG7NcN.png`;export{e as t};

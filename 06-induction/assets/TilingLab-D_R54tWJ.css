@@ -1,0 +1,16 @@
+
+/* Same card look as the InductionLab demos. */
+.tiling[data-v-fbca2c9b]{position:absolute;left:28px;top:118px;width:384px;box-sizing:border-box;padding:12px 14px 8px;text-align:center;color:#193750;font-size:16px;line-height:1.45;font-family:inherit;
+ border-radius:20px;background:linear-gradient(180deg,#fbfdff,#eef4fa);border:1px solid #d5e1ee;
+ box-shadow:0 8px 22px rgba(25,55,80,.10),0 1px 3px rgba(25,55,80,.08)}
+.gridboard[data-v-fbca2c9b]{position:relative;display:grid;grid-auto-rows:1fr;width:288px;height:288px;margin:auto;gap:3px;padding:3px;background:white;border-radius:12px;box-shadow:inset 0 0 0 1px #d5e1ee}
+.gridboard button[data-v-fbca2c9b]{color:white;font-size:22px;line-height:1;border-radius:6px;transition:background .25s}
+.cross[data-v-fbca2c9b]{position:absolute;inset:3px;pointer-events:none;background:linear-gradient(90deg,transparent 49.4%,#193750 49.4% 50.6%,transparent 50.6%),linear-gradient(transparent 49.4%,#193750 49.4% 50.6%,transparent 50.6%)}
+.controls[data-v-fbca2c9b]{display:flex;align-items:center;justify-content:center;gap:7px;margin:8px 0 2px}
+.controls button[data-v-fbca2c9b],select[data-v-fbca2c9b]{background:white;color:#0b7c72;font-weight:bold;padding:3px 12px;border-radius:999px;white-space:nowrap;border:1.5px solid #0d9488;transition:background .2s,transform .2s}
+.controls button[data-v-fbca2c9b]:hover,select[data-v-fbca2c9b]:hover{background:#e3f6f2;transform:translateY(-1px)}
+.controls button.main[data-v-fbca2c9b]{background:#0d9488;color:white;box-shadow:0 3px 8px rgba(13,148,136,.3)}
+.controls button.main[data-v-fbca2c9b]:hover{background:#0b7c72}
+.controls button[data-v-fbca2c9b]:disabled{opacity:.45;cursor:default;transform:none}
+.tile[data-v-fbca2c9b]{display:grid;grid-template-columns:repeat(2,16px);gap:1px;cursor:grab}
+.tile i[data-v-fbca2c9b]{height:16px;background:#f6ad36;border-radius:3px}

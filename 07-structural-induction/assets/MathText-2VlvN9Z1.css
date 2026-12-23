@@ -1,0 +1,17 @@
+
+/* Not scoped: the tspans sit inside other components' SVGs. */
+.m-var { font-family: KaTeX_Math, 'Times New Roman', serif; font-style: italic; font-weight: normal;
+}
+.m-num, .m-sub { font-family: KaTeX_Main, 'Times New Roman', serif; font-style: normal; font-weight: normal;
+}
+/* The only superscript in the demos is a structure's name (0ᴹ), a letter, so it is italic like t^M on the slides. */
+.m-sup { font-family: KaTeX_Math, 'Times New Roman', serif; font-style: italic; font-weight: normal;
+}
+.m-sub, .m-sup { font-size: 70%;
+}
+.math-text .m-sub { vertical-align: -0.25em;
+}
+.math-text .m-sup { vertical-align: 0.5em;
+}
+.math-text { unicode-bidi: isolate; white-space: nowrap;
+}
