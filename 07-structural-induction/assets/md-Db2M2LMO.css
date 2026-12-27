@@ -1,0 +1,7 @@
+
+.slidev-layout .inj-proof[data-v-32df810e] :is(p,ul,li) { font-size: 17px;
+}
+.slidev-layout .inj-proof[data-v-32df810e] :is(p,ul) { margin-block: 5px;
+}
+.slidev-layout .inj-proof > p + p[data-v-32df810e], .slidev-layout .inj-proof > ul + p[data-v-32df810e] { margin-top: 11px;
+}
