@@ -1,0 +1,19 @@
+
+.comp-diagram[data-v-1943af9b] { display:flex; justify-content:center; margin: 8px 0 2px;
+}
+.comp-diagram svg[data-v-1943af9b] { width: 300px; height: auto; pointer-events:none;
+}
+.comp-why[data-v-1943af9b] { font-size: 15px; max-width: 920px; margin: 4px auto 0; line-height: 1.5;
+}
+.comp-why p[data-v-1943af9b] { margin: 0;
+}
+.comp-claim1[data-v-1943af9b] { margin-top: 16px; text-align:center;
+}
+.comp-claim1 p[data-v-1943af9b] { margin: 0; font-size: 21px;
+}
+.comp-claim1 > p[data-v-1943af9b] { margin-top: 8px; font-size: 16px;
+}
+.comp-claim1 .proof-hint[data-v-1943af9b] { font-size: 13px; color:#64748b;
+}
+.comp-claim1 .badge.yes[data-v-1943af9b] { color:#15803d;
+}
