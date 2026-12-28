@@ -1,0 +1,13 @@
+
+.set-generations[data-v-2724ac88] {position:absolute; display:grid; justify-items:center; padding:0; background:transparent}
+button.set-generations[data-v-2724ac88] {cursor:pointer}
+svg[data-v-2724ac88] {width:100%; overflow:visible}
+line[data-v-2724ac88] {stroke:#a3b6ce; stroke-width:2; transition:stroke .3s}
+rect[data-v-2724ac88] {fill:#007e80; transition:fill .3s}
+.off rect[data-v-2724ac88] {fill:#b9c6d6}
+.now rect[data-v-2724ac88] {fill:#bf570c}
+line.now[data-v-2724ac88] {stroke:#bf570c}
+small[data-v-2724ac88] {font:600 15px/1.5 Arial,sans-serif; color:#17676e; background:#e1f5f2; border-radius:18px; padding:1px 13px}
+button:hover small[data-v-2724ac88],button:focus-visible small[data-v-2724ac88] {background:#007e80; color:white}
+text[data-v-2724ac88] {text-anchor:middle; dominant-baseline:central; font:600 20px Arial,sans-serif}
+text[data-v-2724ac88]:not([fill]) {fill:#3549a4}
