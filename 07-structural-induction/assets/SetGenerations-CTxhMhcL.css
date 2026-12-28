@@ -1,0 +1,13 @@
+
+.set-generations[data-v-7d6654a7] {position:absolute; display:grid; justify-items:center; padding:0; background:transparent}
+button.set-generations[data-v-7d6654a7] {cursor:pointer}
+svg[data-v-7d6654a7] {width:100%; overflow:visible}
+line[data-v-7d6654a7] {stroke:#a3b6ce; stroke-width:2; transition:stroke .3s}
+rect[data-v-7d6654a7] {fill:#007e80; transition:fill .3s}
+.off rect[data-v-7d6654a7] {fill:#b9c6d6}
+.now rect[data-v-7d6654a7] {fill:#bf570c}
+line.now[data-v-7d6654a7] {stroke:#bf570c}
+small[data-v-7d6654a7] {font:600 15px/1.5 Arial,sans-serif; color:#17676e; background:#e1f5f2; border-radius:18px; padding:1px 13px}
+button:hover small[data-v-7d6654a7],button:focus-visible small[data-v-7d6654a7] {background:#007e80; color:white}
+text[data-v-7d6654a7] {text-anchor:middle; dominant-baseline:central; font:600 20px Arial,sans-serif}
+text[data-v-7d6654a7]:not([fill]) {fill:#3549a4}

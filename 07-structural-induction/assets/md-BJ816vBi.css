@@ -1,0 +1,21 @@
+
+.closure-claim[data-v-6a6b6d5d] { width: fit-content; margin: 10px auto 12px; padding: 5px 28px; font-size: 1.12em; text-align: center; background: #eff6ff; border: 2px solid #3b82f6; border-radius: 10px;
+}
+.closure-proof[data-v-6a6b6d5d] { display: grid; grid-template-columns: 1fr 1.35fr; gap: 10px 14px;
+}
+.closure-card[data-v-6a6b6d5d] { padding: 6px 14px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;
+}
+.closure-wide[data-v-6a6b6d5d] { position: relative; grid-column: 1 / -1;
+}
+.closure-indent[data-v-6a6b6d5d] { padding-inline-start: 22px;
+}
+.closure-step[data-v-6a6b6d5d] { display: grid; grid-template-columns: 52px 1fr;
+}
+.slidev-layout .closure-claim p[data-v-6a6b6d5d] { margin: 0;
+}
+.slidev-layout .closure-card p[data-v-6a6b6d5d] { margin: 4px 0;
+}
+.slidev-layout .closure-step p[data-v-6a6b6d5d] { margin: 2px 0;
+}
+.closure-step[data-v-6a6b6d5d] { margin-bottom: 1px;
+}

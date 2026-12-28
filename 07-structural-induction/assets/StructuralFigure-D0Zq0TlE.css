@@ -1,0 +1,18 @@
+
+.figure[data-v-1f3cb43e]{display:grid;justify-items:center;align-content:center;padding:0;cursor:pointer;background:transparent}
+svg[data-v-1f3cb43e]{width:100%;overflow:visible}
+text[data-v-1f3cb43e]{font:600 23px Arial,sans-serif;dominant-baseline:central;text-anchor:middle}
+path[data-v-1f3cb43e]{fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+text.label[data-v-1f3cb43e]{font-size:18px}
+.ctor[data-v-1f3cb43e]{cursor:pointer}
+.ctor .hit[data-v-1f3cb43e]{fill:transparent;stroke:transparent;stroke-width:2;transition:fill .2s}
+.ctor:hover .hit[data-v-1f3cb43e],.ctor:focus-visible .hit[data-v-1f3cb43e]{fill:#eef4fa;stroke:#c8d6e5}
+.ctor.used .hit[data-v-1f3cb43e]{fill:#fde6d4;stroke:#bf570c}
+.ctor.off[data-v-1f3cb43e]{opacity:.4;cursor:default}
+.ctor[data-v-1f3cb43e]:focus{outline:none}
+.tower[data-v-1f3cb43e]{transition:transform .3s}
+small.hint[data-v-1f3cb43e]{background:transparent;color:#5b6b7d}
+small.again[data-v-1f3cb43e]{cursor:pointer}
+small.again[data-v-1f3cb43e]:hover{background:#007e80;color:white}
+small[data-v-1f3cb43e]{font:600 15px/1.5 Arial,sans-serif;color:#17676e;background:#e1f5f2;border-radius:18px;padding:1px 13px}
+button:hover small[data-v-1f3cb43e],button:focus-visible small[data-v-1f3cb43e]{background:#007e80;color:white}

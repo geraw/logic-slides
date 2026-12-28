@@ -1,0 +1,19 @@
+
+.inj-claim[data-v-978efb33] { width: fit-content; margin: 0 auto 12px; padding: 5px 24px; font-size: 1.08em; text-align: center; background: #eff6ff; border: 2px solid #3b82f6; border-radius: 10px;
+}
+.slidev-layout .inj-claim p[data-v-978efb33] { margin: 0;
+}
+.inj-proof[data-v-978efb33] { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 12px; width: 706px;
+}
+.inj-card[data-v-978efb33] { padding: 6px 14px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;
+}
+.inj-wide[data-v-978efb33] { grid-column: 1 / -1;
+}
+.inj-step[data-v-978efb33] { display: grid; grid-template-columns: 52px 1fr;
+}
+.inj-case[data-v-978efb33] { display: grid; grid-template-columns: 58px 1fr; column-gap: 8px; align-items: start;
+}
+.slidev-layout .inj-card p[data-v-978efb33] { margin: 4px 0;
+}
+.slidev-layout .inj-case p[data-v-978efb33]:nth-child(odd) { text-align: center; background: #dbeafe; border-radius: 6px;
+}
