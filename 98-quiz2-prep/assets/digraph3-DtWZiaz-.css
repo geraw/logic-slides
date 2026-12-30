@@ -1,0 +1,11 @@
+
+.closure-controls[data-v-3b8a7261] { position: absolute; top: 122px; left: 48px; z-index: 20; display: flex; gap: 8px; font-size: 13px;
+}
+.closure-controls[data-v-3b8a7261] :is(button, a) { padding: 2px 12px; border: 1px solid #cbd5e1 !important; border-radius: 8px; background: #fff; color: #1e3a8a;
+}
+.closure-controls[data-v-3b8a7261] :is(button, a):hover { background: #eff6ff;
+}
+.closure-controls .primary[data-v-3b8a7261] { background: #3730a3; border-color: #3730a3 !important; color: #fff;
+}
+.closure-controls .primary[data-v-3b8a7261]:hover { background: #4338ca;
+}
