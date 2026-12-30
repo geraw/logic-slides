@@ -1,0 +1,15 @@
+
+.hidden-answers { display: flex; align-items: center; gap: 48px;
+}
+.hidden-answers > button { min-width: 170px; padding: 6px 16px; border: 1px solid #3730a3; border-radius: 8px; background: #3730a3; color: #fff; font-size: 15px; cursor: pointer;
+}
+.hidden-answers > button:hover { background: #4338ca;
+}
+.hidden-answers.revealed > button { background: #fff; color: #3730a3;
+}
+.hidden-answers a { width: 68px; text-align: center;
+}
+.hidden-answers:not(.revealed) .answer { display: none;
+}
+.hidden-answers:not(.revealed) a::before { content: '?'; font-weight: 700;
+}

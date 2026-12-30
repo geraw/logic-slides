@@ -1,0 +1,69 @@
+.closure-explorer[data-v-f24ca4fc] { font-size: var(--closure-text, 17px);
+}
+.ce-instruction[data-v-f24ca4fc] { margin: 0 !important; text-align: center; font-size: var(--closure-note, 15px) !important; color: #475569;
+}
+.ce-bar[data-v-f24ca4fc] { display: flex; align-items: stretch; gap: 10px; margin-top: 12px;
+}
+.ce-bar button[data-v-f24ca4fc] { padding: 3px 14px; border: 1px solid #cbd5e1; border-radius: 8px; background: #fff; cursor: pointer; font-size: var(--closure-note, 15px);
+}
+.ce-bar button[data-v-f24ca4fc]:hover { background: #f1f5f9;
+}
+.ce-bar .ce-counter[data-v-f24ca4fc] { border-color: #dc2626; color: #b91c1c;
+}
+.ce-graphs[data-v-f24ca4fc] { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 10px;
+}
+.ce-graphs figure[data-v-f24ca4fc] { margin: 0; padding: 4px 8px 6px; border: 1px solid #e2e8f0; border-radius: 12px; text-align: center;
+}
+.ce-graphs .ce-result[data-v-f24ca4fc] { background: #faf5ff; border-color: #ddd6fe;
+}
+.ce-graphs figcaption[data-v-f24ca4fc] { font-weight: 700; font-size: 17px;
+}
+.ce-graphs svg[data-v-f24ca4fc] { display: block; width: 100%; height: 196px;
+}
+.ce-graphs circle[data-v-f24ca4fc] { fill: #fff; stroke: #334155; stroke-width: 1.6;
+}
+.ce-graphs text[data-v-f24ca4fc] { text-anchor: middle; font-family: KaTeX_Main, 'Times New Roman', serif; font-size: 17px; fill: #1e293b; pointer-events: none;
+}
+.ce-edge path[data-v-f24ca4fc] { fill: none; stroke: var(--c); stroke-width: 2.4;
+}
+.ce-edge polygon[data-v-f24ca4fc] { fill: var(--c);
+}
+.ce-missing path[data-v-f24ca4fc] { stroke-dasharray: 4 4;
+}
+.ce-missing[data-v-f24ca4fc] { opacity: .75;
+}
+.ce-ghost[data-v-f24ca4fc] { fill: none; stroke: #e2e8f0; stroke-width: 1.4;
+}
+.ce-hit[data-v-f24ca4fc] { fill: none; stroke: transparent; stroke-width: 14; cursor: pointer; pointer-events: stroke;
+}
+.ce-hit[data-v-f24ca4fc]:hover, .ce-hit[data-v-f24ca4fc]:focus-visible { stroke: rgb(148 163 184 / 30%); outline: none;
+}
+.ce-status[data-v-f24ca4fc] { font-size: var(--closure-note, 15px); min-height: 22px;
+}
+.ce-status.no[data-v-f24ca4fc] { color: #b91c1c;
+}
+.ce-status.yes[data-v-f24ca4fc] { color: #15803d;
+}
+.ce-verdict[data-v-f24ca4fc] { flex: 1; margin: 0 !important; padding: 8px 14px; border-radius: 10px; text-align: center; font-size: var(--closure-text, 17px) !important;
+}
+.ce-verdict.holds[data-v-f24ca4fc] { background: #f0fdf4; color: #166534;
+}
+.ce-verdict.counter[data-v-f24ca4fc] { background: #fef2f2; color: #991b1b;
+}
+.ce-verdict.invalid[data-v-f24ca4fc] { background: #fffbeb; color: #92400e;
+}
+
+.cover-explorer .ce-graphs svg[data-v-f24ca4fc] { height: 178px;
+}
+.cover-sets[data-v-f24ca4fc] { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; padding: 12px 14px 0;
+}
+.cover-set[data-v-f24ca4fc] { padding: 4px 0; border: 2px solid #e2e8f0; border-radius: 10px; background: #fff; color: #94a3b8; cursor: pointer; font-size: var(--closure-text, 17px);
+}
+.cover-set[data-v-f24ca4fc]:hover, .cover-set[data-v-f24ca4fc]:focus-visible { border-color: var(--c);
+}
+.cover-set[aria-pressed='true'][data-v-f24ca4fc] { border-color: var(--c); background: color-mix(in srgb, var(--c) 14%, white); color: var(--c); font-weight: 700;
+}
+.cover-blob[data-v-f24ca4fc] { fill: var(--c); stroke: var(--c); stroke-linecap: round; stroke-linejoin: round; opacity: .24;
+}
+.cover-out circle[data-v-f24ca4fc] { stroke: #dc2626 !important; stroke-dasharray: 4 3;
+}
